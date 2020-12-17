@@ -1,7 +1,7 @@
 Some common questions that might come up.
 
 ### Why are there two production builds (one for Unix-based systems and one for Windows)?
-One of the really useful features of this web UI is being able to explore a pseudo-filesystem to quickly choose where you want to save a torrent. This file system is populated based on _where_ you have torrents downloaded/seeding. The file path delimiter becomes important here because Windows and Unix-based systems use different ones ('/' and '\\', respectively). 
+One of the really useful features of this web UI is being able to explore a pseudo-filesystem to quickly choose where you want to save a torrent. This file system is populated based on _where_ you have torrents downloaded/seeding. The file path delimiter becomes important here because Windows and Unix-based systems use different ones ('\\' and '/', respectively). 
 
 Choosing the right build helps ensure a smooth experience when using the filesystem explorer.
 
